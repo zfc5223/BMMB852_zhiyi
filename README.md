@@ -20,3 +20,4 @@ results for that project.
 | Week 10 | ChIP-seq and ATAC-seq peak calling | [README](./week10/README.md) |
 | Week 11 | Visual evaluation of RNA-seq expression | [README](./week11/README.md) |
 | Week 12 | Comparing RNA-seq quantification methods | [README](./week12/README.md) |
+| Week 13 | Evaluate simulated differential expression | [README](./week13/README.md) |

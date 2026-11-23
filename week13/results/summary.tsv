@@ -1,0 +1,5 @@
+method	scope	genes	TP	FP	TN	FN	precision	recall	specificity	F1	balanced_accuracy
+edgeR	all_genes	10000	46	4	9833	117	0.9200	0.2822	0.9996	0.4319	0.6409
+edgeR	tested_genes	2201	46	4	2097	54	0.9200	0.4600	0.9981	0.6133	0.7290
+DESeq2	all_genes	10000	57	18	9819	106	0.7600	0.3497	0.9982	0.4790	0.6739
+DESeq2	tested_genes	2804	57	18	2654	75	0.7600	0.4318	0.9933	0.5507	0.7125
