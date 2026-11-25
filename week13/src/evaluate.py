@@ -78,7 +78,7 @@ def main():
             if row:
                 tested_labels.append(label)
             calls.append((method, gene, source["status"], source["filter"],
-                          int(bool(row)), fmt(fdr), label))
+                          int(bool(row)), f"{fdr:.4g}" if row else "NA", label))
         stats[method] = (labels, tested_labels)
 
     summary = []
