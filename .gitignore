@@ -5,3 +5,7 @@
 pixi.toml
 pixi.lock
 .gitattributes
+
+/temp/
+/week15/data/*.gmt
+/week15/data/c5.go.bp.v2024.1.Hs.json
