@@ -21,3 +21,5 @@ results for that project.
 | Week 11 | Visual evaluation of RNA-seq expression | [README](./week11/README.md) |
 | Week 12 | Comparing RNA-seq quantification methods | [README](./week12/README.md) |
 | Week 13 | Evaluate simulated differential expression | [README](./week13/README.md) |
+| Week 14 | PCA and heatmap | [README](./week14/README.md) |
+| Week 15 | Functional enrichment analysis | [README](./week15/README.md) |
